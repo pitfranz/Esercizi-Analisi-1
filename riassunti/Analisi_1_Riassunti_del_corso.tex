@@ -1,53 +1,291 @@
-\documentclass[11pt,a4paper]{article}
+\documentclass[11pt,a4paper,openany]{book}
 \usepackage[margin=24mm]{geometry}
-\usepackage{xcolor}
-\usepackage{pdfpages}
-\usepackage[hypertexnames=false,colorlinks=true,linkcolor=forest]{hyperref}
-\definecolor{forest}{HTML}{285B48}
-\hypersetup{pdftitle={Analisi 1 - Riassunti del corso}}
-\renewcommand{\contentsname}{Indice dei riassunti}
+\usepackage{amsmath,amssymb,mathtools,xcolor}
+\usepackage[colorlinks=true,linkcolor=teal]{hyperref}
+\definecolor{verde}{HTML}{285B48}
+\newcommand{\R}{\mathbb R}
+\newcommand{\N}{\mathbb N}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\C}{\mathbb C}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\esempio}{\paragraph{Esempio svolto}}
+\renewcommand{\contentsname}{Indice}
+\renewcommand{\chaptername}{Capitolo}
 \setcounter{tocdepth}{1}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{5pt}
+\raggedbottom
+\hypersetup{pdftitle={Analisi 1 - Riassunti del corso}}
 \begin{document}
 \begin{titlepage}
-\color{forest}\sffamily
-\vspace*{40mm}
-{\Large ANALISI MATEMATICA 1\par}
-\vspace{8mm}
-{\Huge\bfseries Riassunti del corso\par}
-\vspace{8mm}
-\noindent\rule{\linewidth}{0.7pt}\par
-\vspace{6mm}
-{\Large 27 riassunti in ordine di lezione\par}
+\color{verde}\sffamily\vspace*{42mm}
+{\Large ANALISI MATEMATICA 1\par}\vspace{8mm}
+{\Huge\bfseries Riassunti del corso\par}\vspace{8mm}
+\rule{\linewidth}{0.7pt}\par\vspace{6mm}
+{\large Definizioni, teoremi ed esempi in ordine di lezione\par}
 \end{titlepage}
 \tableofcontents
-\clearpage
-\includepdf[pages=-,addtotoc={1,section,1,{Insiemi numerici e reali},topic1}]{\detokenize{01_Insiemi_numerici_e_reali.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Estremanti},topic2}]{\detokenize{02_Estremanti.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Numeri complessi},topic3}]{\detokenize{03_Numeri_complessi.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Funzioni},topic4}]{\detokenize{04_Funzioni.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Successioni},topic5}]{\detokenize{05_Successioni.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Successioni geometriche},topic6}]{\detokenize{06_Successioni_geometriche.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Fibonacci e sezione aurea},topic7}]{\detokenize{07_Fibonacci_e_sezione_aurea.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Sottosuccessioni},topic8}]{\detokenize{08_Sottosuccessioni.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Limiti e asintoti},topic9}]{\detokenize{09_Limiti_e_asintoti.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Limiti notevoli e stime asintotiche},topic10}]{\detokenize{10_Limiti_notevoli_e_stime_asintotiche.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Continuità e discontinuità},topic11}]{\detokenize{11_Continuita_e_discontinuita.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Weierstrass e teorema degli zeri},topic12}]{\detokenize{12_Weierstrass_e_teorema_degli_zeri.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Derivate e regolarità},topic13}]{\detokenize{13_Derivate_e_regolarita.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Convessità e concavità},topic14}]{\detokenize{14_Convessita_e_concavita.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Punti di flesso},topic15}]{\detokenize{15_Punti_di_flesso.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Minimi massimi e parità},topic16}]{\detokenize{16_Minimi_massimi_e_parita.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Convessità e flessi},topic17}]{\detokenize{26_Convessita_e_flessi.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Teorema di de l’Hôpital},topic18}]{\detokenize{27_Teorema_di_De_lHopital.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Funzioni iperboliche},topic19}]{\detokenize{28_Funzioni_iperboliche.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Algebra degli o-piccoli},topic20}]{\detokenize{29_Algebra_degli_o_piccoli.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Taylor},topic21}]{\detokenize{30_Taylor.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Integrali},topic22}]{\detokenize{32_Integrali.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Integrali impropri},topic23}]{\detokenize{35_Integrali_impropri.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Funzioni integrali},topic24}]{\detokenize{37_Funzioni_integrali.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Serie numeriche (A)},topic25}]{\detokenize{38_Serie_A.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Serie numeriche (B)},topic26}]{\detokenize{39_Serie_B.pdf}}
-\includepdf[pages=-,addtotoc={1,section,1,{Serie numeriche (C)},topic27}]{\detokenize{40_Serie_C.pdf}}
+\chapter{Insiemi numerici e reali}
+\textit{Lezioni 1--2}
+\section{Insiemi, campo e ordine}
+Le inclusioni sono $\N\subset\mathbb Z\subset\Q\subset\R$. I razionali sono i quozienti $p/q$ con $p,q\in\mathbb Z$ e $q\ne0$. La divisione decimale produce un resto fra $0$ e $|q|-1$: o il resto si annulla o si ripete, dando uno sviluppo periodico. Viceversa, moltiplicando un periodico per una potenza di $10$ e sottraendo si ottiene una frazione: $100(0,\overline{27})-0,\overline{27}=27$.
+Se $\sqrt2=p/q$ in termini ridotti, $p^2=2q^2$ rende $p$ pari e poi anche $q$ pari, assurdo. $\R$ è un campo ordinato completo. La completezza garantisce il supremo degli insiemi non vuoti limitati superiormente. La proprietà archimedea fornisce $n\in\N$ con $n>x$ per ogni $x\in\R$ e permette di trovare un razionale fra $a<b$: scegli $n(b-a)>1$ e un intero $m$ con $na<m<nb$.
+\section{Induzione e cardinalità}
+Verifica $P(n_0)$ e dimostra $P(n)\Rightarrow P(n+1)$. Per esempio,
+\[
+\sum_{k=1}^{n+1}k=\frac{n(n+1)}2+n+1=\frac{(n+1)(n+2)}2.
+\]
+Per $x\ge-1$, se $(1+x)^n\ge1+nx$, moltiplica per $1+x\ge0$ e usa $nx^2\ge0$ per ottenere Bernoulli all'ordine successivo.
+Due insiemi hanno la stessa cardinalità se esiste una biezione. $\mathbb Z$ e $\Q$ sono numerabili (per $\Q$, enumera le coppie intere e scarta i doppioni). $\R$ è non numerabile per diagonalizzazione.
+\section{Intervalli e distanza}
+$|x-a|<r$ equivale ad $a-r<x<a+r$. $\pm\infty$ sono estremi della retta estesa. Un ordinamento parziale è riflessivo, antisimmetrico e transitivo; quello dei reali è totale.
+\chapter{Estremanti}
+\textit{Lezione 3}
+\section{Definizioni e caratterizzazione}
+Un maggiorante $M$ verifica $x\le M$ per ogni $x\in A$. Il minimo dei maggioranti è $\sup A$; se appartiene ad $A$ è il massimo. Duali per $\inf A$ e minimo. Se $A\subseteq B$ e i due insiemi sono non vuoti, $\inf B\le\inf A\le\sup A\le\sup B$ negli estesi.
+\[
+s=\sup A\iff
+\left(\forall x\in A,\ x\le s\right)
+\quad\text{e}\quad
+\left(\forall\varepsilon>0\ \exists x\in A,\ s-\varepsilon<x\right).
+\]
+La seconda condizione esclude ogni maggiorante minore di $s$. Per l'infimo si cerca un elemento $x<i+\varepsilon$.
+\esempio
+Per $A=\{2^{-n}:n\ge1\}$ il massimo è $1/2$. L'infimo è $0$: è un minorante e basta $n>\log_2(1/\varepsilon)$ per trovare $2^{-n}<\varepsilon$. Nessun termine è zero. Per $B=(0,1)$, $\inf B=0$ e $\sup B=1$, entrambi fuori dall'insieme.
+\chapter{Numeri complessi}
+\textit{Lezioni 4--7}
+\section{Forma algebrica e geometria}
+$z=x+iy$, $i^2=-1$, $\bar z=x-iy$ e $|z|=\sqrt{x^2+y^2}$. Addizione e sottrazione agiscono sulle coordinate. Il prodotto è $(x+iy)(u+iv)=(xu-yv)+i(xv+yu)$. Il coniugio conserva somme e prodotti, $\bar{\bar z}=z$, $z\bar z=|z|^2$ e $z^{-1}=\bar z/|z|^2$ per $z\ne0$. Il modulo è moltiplicativo e $|z+w|\le|z|+|w|$, come segue espandendo il quadrato e stimando $\Re(z\bar w)\le|z||w|$.
+\[
+\frac{1+i}{3i}=\frac{(1+i)(-3i)}9=\frac{1-i}{3}.
+\]
+Il piano di Gauss rappresenta $x,y$ come coordinate. Opposto, coniugato e reciproco corrispondono rispettivamente a rotazione di $\pi$, riflessione rispetto all'asse reale, e inversione del modulo con cambio di segno dell'argomento.
+\section{Forma polare, potenze e radici}
+Scrivi $z=r(\cos\theta+i\sin\theta)=re^{i\theta}$, con $r>0$ e argomento definito modulo $2\pi$. Scegli $\theta$ usando il quadrante, specialmente quando $x\le0$. Nei prodotti si moltiplicano i moduli e si sommano gli argomenti, nei quozienti si dividono e si sottraggono. Segue De Moivre: $(re^{i\theta})^m=r^me^{im\theta}$.
+\[
+w^m=z\iff w=r^{1/m}e^{i(\theta+2k\pi)/m},\quad k=0,\ldots,m-1.
+\]
+Queste radici formano un poligono regolare. Per $-8$ le radici terze sono $1+i\sqrt3,-2,1-i\sqrt3$. Per $-i$ le radici seste hanno modulo $1$ e angoli $-\pi/12+k\pi/3$. Per $-16$ le quarte hanno modulo $2$ e angoli $\pi/4+k\pi/2$. Per $7-7i$ le terze hanno modulo $(7\sqrt2)^{1/3}$ e angoli $-\pi/12+2k\pi/3$.
+\section{Esponenziale, logaritmo e polinomi}
+$e^{x+iy}=e^x(\cos y+i\sin y)$ e i logaritmi di $re^{i\theta}$ sono $\ln r+i(\theta+2k\pi)$. Fissare un argomento principale seleziona un valore, con le identità additive da interpretare modulo $2\pi i$. $\C$ è un campo, ma non ammette un ordine compatibile con le operazioni: $i^2=-1$ dovrebbe essere non negativo.
+Ogni polinomio complesso di grado $m$ ha $m$ radici contate con molteplicità. Per coefficienti reali, $P(\bar z)=\overline{P(z)}$, quindi le radici non reali vengono in coppie coniugate. Per $az^2+bz+c=0$ scegli una radice quadrata di $b^2-4ac$ e usa entrambi i segni in $(-b\pm\sqrt{b^2-4ac})/(2a)$.
+\chapter{Funzioni}
+\textit{Lezioni 8--9}
+\section{Dominio, immagine e proprietà}
+Una funzione $f:A\to B$ assegna un solo valore a ogni ingresso. È suriettiva se $f(A)=B$, iniettiva se $f(x)=f(y)$ implica $x=y$. Una stretta monotonia implica iniettività. La sola derivabilità non è sufficiente: $x^3-x$ assume il valore zero in tre punti. Estremi e limitatezza si studiano sull'immagine. Per $x^2$ su $\R$ il minimo è $0$ e manca il massimo; $e^x$ ha infimo $0$ non raggiunto; $\sin x$ ha estremi $\pm1$.
+Su un dominio simmetrico, parità e disparità significano $f(-x)=f(x)$ e $f(-x)=-f(x)$. La periodicità richiede un $T>0$ con $f(x+T)=f(x)$ e dominio compatibile con le traslazioni.
+\section{Composizione e inversa}
+$\operatorname{dom}(g\circ f)=\{x\in\operatorname{dom} f:f(x)\in\operatorname{dom}g\}$. In generale $(e^{(\cdot)}\circ(\cdot)^2)(x)=e^{x^2}$ mentre la composizione inversa nell'ordine dà $e^{2x}$. La composizione è associativa. Una biezione ammette un'inversa, il cui grafico si ottiene riflettendo rispetto a $y=x$. Per una funzione iniettiva si può restringere il codominio all'immagine.
+\esempio
+Per $f(x)=x^2$ su $[0,\infty)$ l'inversa è $\sqrt y$; sul ramo $(-\infty,0]$ è $-\sqrt y$. La composizione $\ln(\sqrt[3]x)$ richiede $x>0$ e vale $\frac13\ln x$.
+\chapter{Successioni e limiti}
+\textit{Lezioni 10--12}
+\section{Limite, soglie e monotonia}
+Una successione è una funzione degli interi da un indice iniziale. È limitata se $|a_n|\le M$ per tutti gli indici. Una proprietà è definitiva se vale per $n\ge N$.
+\[
+a_n\to L\iff\forall\varepsilon>0\ \exists N\ \forall n\ge N:\ |a_n-L|<\varepsilon.
+\]
+Per $\frac{2n+1}{n+1}=2-\frac1{n+1}$ basta $n+1>1/\varepsilon$. Per $\sqrt{n-3}\to+\infty$ basta $n>M^2+3$ per superare $M>0$. Per $e^{1/n}\to1$ usa $1/n<\ln(1+\varepsilon)$. Convergenza implica limitatezza e unicità del limite. Se $L>0$, usa $\varepsilon=L/2$ per la positività definitiva. Una successione crescente converge al supremo se limitata, altrimenti diverge a $+\infty$; duale per le decrescenti.
+\section{Confronto, algebra e ordini}
+Somme e prodotti conservano i limiti finiti, il quoziente richiede limite del denominatore non nullo. Per esempio $a_nb_n-AB=(a_n-A)b_n+A(b_n-B)$ e $b_n$ è limitata. Se $a_n\le b_n\le c_n$ definitivamente e gli estremi tendono a $L$, anche $b_n\to L$. Così $\sin n/n\to0$. Se $a_n\to+\infty$, $1/a_n\to0^+$. Forme come $0/0$, $\infty-\infty$ e $1^\infty$ richiedono un passaggio ulteriore.
+\[
+e=\lim_n(1+1/n)^n,\qquad
+\binom nk=\frac{n!}{k!(n-k)!},\qquad
+n!\sim\sqrt{2\pi n}(n/e)^n.
+\]
+Per $a>1$ e $p>0$, $\log n=o(n^p)$, $n^p=o(a^n)$ e $a^n=o(n!)$. Per termini positivi il rapporto $a_{n+1}/a_n$ definitivamente sotto $q<1$ dà decadimento geometrico; sopra $q>1$ dà crescita illimitata. $u_n\sim v_n$ significa $u_n/v_n\to1$; nelle differenze la cancellazione può rendere tali equivalenze inutilizzabili.
+\chapter{Successioni geometriche}
+\textit{Lezioni 11--12}
+Per $n\ge0$, $a_n=a_0q^n$. Classificando $q^n$: per $|q|<1$ tende a zero, per $q=1$ è costante, per $q>1$ tende a $+\infty$, per $q=-1$ oscilla fra $\pm1$, per $q<-1$ i pari e dispari divergono con segni opposti. Per $q=0$ si parte da $a_0$ e i termini successivi sono zero. Se $q>1$, Bernoulli dà $q^n\ge1+n(q-1)$; se $0<|q|<1$, applicalo a $1/|q|$ e prendi il reciproco. Per $a_0\ne1$ moltiplica il risultato per $a_0$, controllandone il segno.
+\esempio
+$(-2/3)^n\to0$ per confronto in modulo. Con $a_0=-2$ e $q=3$, $a_n\to-\infty$.
+\chapter{Fibonacci e sezione aurea}
+\textit{Lezioni 12--13}
+Il rapporto aureo soddisfa $\varphi=1+1/\varphi$, quindi $\varphi=(1+\sqrt5)/2$. Se $F_0=0,F_1=1$ e $F_{n+2}=F_{n+1}+F_n$, il rapporto $r_n=F_{n+1}/F_n$ verifica $r_{n+1}=1+1/r_n$. Per provare la convergenza si può usare la formula di Binet:
+\[
+F_n=\frac{\varphi^n-\psi^n}{\sqrt5},\qquad \psi=\frac{1-\sqrt5}{2}.
+\]
+Le due potenze risolvono la ricorrenza caratteristica $t^2=t+1$ e la combinazione soddisfa i dati iniziali. Poiché $|\psi/\varphi|<1$, $F_{n+1}/F_n\to\varphi$.
+\chapter{Sottosuccessioni}
+\textit{Lezione 13}
+Una sottosuccessione $a_{n_k}$ usa indici interi strettamente crescenti. Poiché $n_k\to\infty$, ogni disuguaglianza definitiva per $a_n$ si trasferisce all'estrazione. Se $a_n\to L$, tutte le estrazioni tendono a $L$. Se due hanno limiti diversi, la successione non converge. Per $(-1)^n$ i pari tendono a $1$ e i dispari a $-1$.
+Il teorema di Bolzano--Weierstrass garantisce una sottosuccessione convergente a ogni successione reale limitata. Dimezzando un intervallo chiuso che contiene tutti i termini, scegli ogni volta una metà che contiene infiniti termini e un indice più grande del precedente. Gli intervalli annidati hanno diametro tendente a zero e gli elementi estratti convergono al loro punto comune.
+\chapter{Limiti di funzioni e asintoti}
+\textit{Lezioni 14--16}
+\section{Definizioni e uso}
+$\lim_{x\to a}f(x)=L$ se per ogni $\varepsilon>0$ c'è $\delta>0$ tale che $0<|x-a|<\delta$ implica $|f(x)-L|<\varepsilon$ per $x$ del dominio. Limiti laterali si ottengono imponendo $x<a$ o $x>a$. Quando entrambi i lati sono di accumulazione, il limite bilatero esiste se coincidono. A $+\infty$ sostituisci la condizione con $x>M$. Il criterio per successioni consente di smentire un limite esibendo due avvicinamenti con risultati diversi.
+\section{Asintoti verticali, orizzontali e obliqui}
+$x=a$ è asintoto verticale se almeno un limite laterale è infinito. $y=L$ è asintoto orizzontale se $f(x)\to L$ a uno degli infiniti. Per $y=mx+q$ con $m\ne0$ cerca separatamente a destra e sinistra
+\[
+m=\lim\frac{f(x)}x,\qquad q=\lim(f(x)-mx).
+\]
+Per $f(x)=(x^2+1)/(x-1)=x+1+2/(x-1)$, gli asintoti sono $x=1$ e $y=x+1$.
+\chapter{Limiti notevoli e stime asintotiche}
+\textit{Lezioni 14--16}
+\[
+\begin{aligned}
+\frac{\sin x}{x}&\to1,&\frac{\tan x}{x}&\to1,&
+\frac{1-\cos x}{x^2}&\to\frac12,\\
+\frac{e^x-1}{x}&\to1,&\frac{\ln(1+x)}{x}&\to1,&
+\frac{(1+x)^\alpha-1}{x}&\to\alpha
+\end{aligned}
+\qquad (x\to0).
+\]
+Per il coseno usa $1-\cos x=2\sin^2(x/2)$. Le equivalenze si compongono con un argomento che tende a zero rispettando il dominio. Nei prodotti e nei quozienti si possono sostituire fattori equivalenti; nelle somme con cancellazione serve un ordine più preciso.
+\esempio
+$\frac{1-\cos(3x)}{x\sin(2x)}\to(9/2)/2=9/4$. Per $1^\infty$ usa il logaritmo: $(1+2/x)^x=\exp[x\ln(1+2/x)]\to e^2$.
+\chapter{Continuità e discontinuità}
+\textit{Lezioni 17--19}
+$f$ è continua in $a$ quando tende a $f(a)$ lungo il dominio. Somma e prodotto di continue sono continui; il quoziente richiede denominatore non nullo e la composta richiede continuità nel punto di raccordo. Le discontinuità possono essere eliminabili (limite finito ma valore mancante o diverso), a salto (limiti laterali finiti distinti), o con un lato infinito o oscillante.
+\esempio
+Per $f(x)=\sin x/x$ se $x\ne0$ e $f(0)=c$, la continuità impone $c=1$. Per $f(x)=ax+1$ a sinistra di $1$ e $f(x)=x^2$ a destra, il raccordo continuo richiede $a=0$ e $f(1)=1$.
+\chapter{Weierstrass e teorema degli zeri}
+\textit{Lezione 19}
+Su $[a,b]$ una funzione continua raggiunge massimo e minimo. Intervallo chiuso e limitato e continuità servono nelle ipotesi: $f(x)=x$ su $(0,1)$ non raggiunge né $0$ né $1$. Il teorema dei valori intermedi assicura ogni valore fra $f(a)$ e $f(b)$. In particolare, $f(a)f(b)<0$ garantisce uno zero interno. Per unicità serve una condizione ulteriore, per esempio stretta monotonia.
+\esempio
+$f(x)=x^3+x-1$ è continua, $f(0)<0<f(1)$ e $f'(x)=3x^2+1>0$. Esiste quindi esattamente uno zero in $(0,1)$. La bisezione restringe l'intervallo mantenendo segni opposti ai capi.
+\chapter{Derivate e regolarità}
+\textit{Dalle derivate alla lezione 26}
+\[
+f'(a)=\lim_{h\to0}\frac{f(a+h)-f(a)}h,\qquad
+y=f(a)+f'(a)(x-a).
+\]
+Una derivata finita implica continuità perché $f(a+h)-f(a)=h[f(a+h)-f(a)]/h$. La continuità da sola non basta: $|x|$ ha derivate laterali opposte in $0$. Una derivata infinita può indicare una tangente verticale: per $x^{1/3}$ il rapporto incrementale in zero tende a $+\infty$. Una funzione può essere derivabile senza essere $C^1$: $x^2\sin(1/x)$ prolungata a zero ha derivata in zero ma non continua in zero.
+Prodotto, quoziente e catena danno $(fg)'=f'g+fg'$, $(f/g)'=(f'g-fg')/g^2$ e $(g\circ f)'=(g'\circ f)f'$. Lagrange richiede continuità sul chiuso e derivabilità nell'interno, e produce $f'(c)=(f(b)-f(a))/(b-a)$.
+\chapter{Convessità e concavità}
+\textit{Lezione 26}
+Su un intervallo, la convessità equivale alla convessità dell'epigrafico e alla disuguaglianza delle corde
+\[
+f((1-t)x+ty)\le(1-t)f(x)+tf(y),\qquad 0\le t\le1.
+\]
+Per la concavità si inverte il verso. Una funzione convessa derivabile sta sopra ogni tangente e ha derivata non decrescente. Se è due volte derivabile, la convessità equivale a $f''\ge0$ sull'intervallo. Per $e^x$, $f''=e^x>0$; per $\ln x$, $f''=-1/x^2<0$ su $x>0$.
+\chapter{Punti di flesso}
+\textit{Lezione 26}
+Un flesso richiede un cambio di concavità e, nella definizione del corso, continuità e tangente, anche verticale. Cerca i candidati dove $f''$ è nulla o non esiste, poi studia i due lati. Per $x^3$, $f''=6x$ cambia segno e la tangente al flesso è $y=0$. Per $x^4$, $f''=12x^2$ si annulla senza cambio di segno. Per $x^{1/3}$ la concavità cambia in zero e la tangente è verticale.
+\chapter{Minimi, massimi e parità}
+\textit{Lezione 26}
+Un estremo locale interno di una funzione derivabile è stazionario. Se $f'(a)=0$, $f''(a)>0$ dà un minimo locale stretto, $f''(a)<0$ un massimo locale stretto. Se $f''(a)=0$, studia il segno di $f'$ o il primo termine non nullo di Taylor. Per una funzione convessa derivabile, un punto stazionario è minimo assoluto per la disuguaglianza della tangente. La derivata di una pari è dispari e quella di una dispari è pari.
+\esempio
+$f(x)=x^3-3x^2-9x$ ha $f'(x)=3(x-3)(x+1)$ e $f''(x)=6x-6$. Quindi $-1$ è un massimo locale e $3$ un minimo locale.
+\chapter{Convessità e flessi: sintesi operativa}
+\textit{Lezione 26}
+Trova prima il dominio. Per ogni intervallo di regolarità, calcola $f''$ e separa gli zeri dai punti dove manca. Segna il verso di concavità sui tratti e verifica continuità e tangente solo nei candidati di cambio. Distingui $f'(a)=0$ (candidato estremo) da $f''(a)=0$ (candidato flesso).
+\esempio
+Per $f=x^3-3x^2-9x$ il flesso è in $x=1$, con $f(1)=-11$ e $f'(1)=-12$. La tangente è $y=-11-12(x-1)$. Gli estremi locali si trovano invece risolvendo $f'=0$.
+\chapter{Teorema di de l'Hôpital}
+\textit{Lezione 27}
+Per forme $0/0$ o $\infty/\infty$, se $f,g$ sono derivabili su un intorno bucato (o su un tratto laterale), $g'\ne0$ e $f'/g'$ ammette limite finito o infinito, il quoziente $f/g$ ha lo stesso limite. Controlla la forma a ogni applicazione, e deriva separatamente numeratore e denominatore.
+\esempio
+$\lim_{x\to0}(e^x-1-x)/x^2=\lim_{x\to0}(e^x-1)/(2x)=1/2$. Per $x\ln x$ con $x\to0^+$ riscrivi $\ln x/(1/x)$: il rapporto delle derivate è $-x\to0$. Per una forma di potenza positiva usa l'esponenziale del logaritmo.
+\chapter{Funzioni iperboliche}
+\textit{Lezione 28}
+\[
+\sinh x=\frac{e^x-e^{-x}}2,\quad \cosh x=\frac{e^x+e^{-x}}2,\quad
+\tanh x=\frac{\sinh x}{\cosh x}.
+\]
+$\sinh$ è dispari e strettamente crescente, $\cosh$ è pari con minimo $1$, $\tanh$ è dispari e cresce fra $-1$ e $1$. Le derivate sono $\cosh x$, $\sinh x$, $1/\cosh^2x$. Dalle definizioni segue $\cosh^2x-\sinh^2x=1$. Invertendo l'esponenziale positivo si ricavano
+\[
+\begin{gathered}\operatorname{arsinh} y=\ln(y+\sqrt{y^2+1}),\\
+\operatorname{arcosh} y=\ln(y+\sqrt{y^2-1})\ (y\ge1),\\
+\operatorname{artanh} y=\tfrac12\ln\frac{1+y}{1-y}\ (|y|<1).\end{gathered}
+\]
+Per $\operatorname{arcosh}$ si inverte il ramo $x\ge0$.
+\chapter{Algebra degli o-piccoli}
+\textit{Lezione 29}
+$f=o(g)$ significa $f/g\to0$, con $g$ definitivamente non nullo nel limite considerato. Sommare due $o(g)$ dà ancora $o(g)$ e moltiplicare $o(g)$ per $h$ dà $o(gh)$ dove i quozienti sono definiti. Vicino a zero, $o(x^3)$ è anche $o(x^2)$. Se $f=g+o(g)$ allora $f\sim g$. In una differenza fra equivalenti i termini principali possono cancellarsi.
+\esempio
+$\sin x=x-x^3/6+o(x^3)$ ed $e^x=1+x+x^2/2+o(x^2)$ implicano $e^x-1-\sin x=x^2/2+o(x^2)$. Dividendo per $x^2$ il limite è $1/2$.
+\chapter{Formula di Taylor}
+\textit{Lezioni 30--31}
+\section{Polinomio e resti}
+Con $h=x-a$ e $f$ sufficientemente regolare,
+\[
+f(a+h)=\sum_{k=0}^n\frac{f^{(k)}(a)}{k!}h^k+o(h^n).
+\]
+Il resto di Lagrange è $R_n=f^{(n+1)}(\xi)h^{n+1}/(n+1)!$, con $\xi$ fra $a$ e $a+h$. Se $|f^{(n+1)}|\le M$, allora $|R_n|\le M|h|^{n+1}/(n+1)!$. Per $\sqrt e=e^{1/2}$ il polinomio cubico vale $79/48$ e il resto è fra $0$ e $1/192$.
+\section{Maclaurin e applicazioni}
+\[
+\begin{aligned}
+e^x&=1+x+x^2/2+x^3/6+o(x^3),\\
+\sin x&=x-x^3/6+o(x^3),\\
+\cos x&=1-x^2/2+x^4/24+o(x^4),\\
+\ln(1+x)&=x-x^2/2+x^3/3+o(x^3).
+\end{aligned}
+\]
+Per $\ln x$ attorno a $1$ usa $h=x-1$. In $e^t-\cos t-\sin t$ restano $t^2+o(t^2)$: con $t=1/n$, moltiplicando per $n^\alpha$ il limite è $0,1,+\infty$ rispettivamente per $\alpha<2,\alpha=2,\alpha>2$. Componendo Taylor fino al grado sei, $\ln(\cos x)=-x^2/2-x^4/12-x^6/45+o(x^6)$, quindi la sesta derivata in zero è $-16$.
+Se il primo termine dopo la costante è $ch^k$, con $k\ge2$, per $k$ pari il segno di $c$ distingue minimo e massimo; per $k$ dispari si hanno valori da entrambi i lati di $f(a)$.
+\chapter{Integrali}
+\textit{Lezioni 32--34}
+\section{Somme di Riemann}
+Per una partizione $a=x_0<\cdots<x_n=b$, poni $\Delta x_j=x_j-x_{j-1}$, $m_j=\inf f$ e $M_j=\sup f$ sul tratto $j$. Le somme inferiore e superiore sono $\sum m_j\Delta x_j$ e $\sum M_j\Delta x_j$. Raffinando, la prima sale e la seconda scende. $f$ è integrabile se si può rendere la differenza minore di ogni $\varepsilon>0$. Continue e monotone limitate su $[a,b]$ sono integrabili. L'indicatrice dei razionali su $[5,9]$ ha somme sempre $0$ e $4$, quindi non è integrabile.
+\esempio
+Per $f(x)=x^3$ su $[0,2]$, la somma superiore uniforme è
+\[
+S_n=\frac{16}{n^4}\sum_{j=1}^n j^3=4(1+1/n)^2\longrightarrow4.
+\]
+La somma inferiore ha lo stesso limite.
+\section{Proprietà e teorema fondamentale}
+L'integrale è lineare, additivo sui tratti, monotono e cambia segno scambiando i capi. $\left|\int f\right|\le\int |f|$. Su $[-a,a]$ una funzione pari dà il doppio dell'integrale su $[0,a]$, una dispari dà zero. Se $f$ è continua, assume il suo valore medio $\frac1{b-a}\int_a^b f$.
+Se $F'=f$, tutte le primitive su un intervallo sono $F+C$. Per $f$ continua, $G(x)=\int_a^x f(t)\dd t$ soddisfa $G'=f$ e $\int_a^b f=F(b)-F(a)$. Ricorda $\int(1/x)\dd x=\ln|x|+C$ su ciascun intervallo di segno costante.
+\section{Sostituzione e parti}
+Per $u=g(x)$ sostituisci $g'(x)\dd x=\dd u$ e trasforma entrambi gli estremi. Per parti, $\int_a^b uv'=[uv]_a^b-\int_a^b u'v$. Per esempio
+\[
+\int_0^1 2x e^{x^2}\dd x=e-1,\qquad
+\int_0^1 xe^x\dd x=[(x-1)e^x]_0^1=1.
+\]
+Per fratte razionali dividi prima se il numeratore ha grado non minore del denominatore, poi scomponi in fratti semplici. Per un denominatore quadratico irriducibile, completa il quadrato e separa un termine proporzionale alla sua derivata da quello che porta all'arcotangente.
+\chapter{Integrali impropri}
+\textit{Lezione 35}
+\section{Definizioni e modelli}
+Tronca prima del punto problematico e passa al limite. Per esempio,
+$\int_a^\infty f=\lim_{R\to\infty}\int_a^R f$ e
+$\int_a^b f=\lim_{t\downarrow a}\int_t^b f$ quando il problema è in $a$. Il limite finito dà convergenza. Con più estremi problematici separa i tratti e chiedi convergenza su ognuno. I tagli simmetrici della tangente su $(-\pi/2,\pi/2)$ danno zero, ma i limiti separati divergono con segni opposti.
+\[
+\int_0^1 x^{-\alpha}\dd x<\infty\iff\alpha<1,\qquad
+\int_1^\infty x^{-\alpha}\dd x<\infty\iff\alpha>1.
+\]
+Per $\alpha=1$ la primitiva è $\ln x$. Con $x^{-\alpha}|\ln x|^{-\beta}$ il caso limite $\alpha=1$ converge per $\beta>1$ sia a zero sia all'infinito, ponendo $u=|\ln x|$.
+\section{Confronto e convergenza assoluta}
+Se $0\le f\le g$ vicino all'estremo, convergenza di $g$ implica convergenza di $f$, divergenza di $f$ implica divergenza di $g$. Se $f/g\to c\in(0,\infty)$ i caratteri coincidono. Convergenza dell'integrale di $|f|$ implica quella di $f$. Per $x\ge1$, $e^{-x^2}\le e^{-x}$, quindi l'integrale gaussiano sulla coda converge. Per $\sin x$ da $0$ a $R$ risulta $1-\cos R$, che non ha limite.
+\chapter{Funzioni integrali}
+\textit{Lezione 37}
+Per $f$ continua e $a,b$ derivabili con valori nell'intervallo di definizione di $f$,
+\[
+F(x)=\int_{a(x)}^{b(x)}f(t)\dd t,\qquad
+F'(x)=f(b(x))b'(x)-f(a(x))a'(x).
+\]
+Scrivi $F=G(b(x))-G(a(x))$ con $G$ primitiva, poi applica la catena. Un estremo fisso contribuisce zero.
+\esempio
+Per $F(x)=\int_0^{x^2}e^{-t^2}\dd t$, $F'(x)=2xe^{-x^4}$. Per $H(x)=\int_0^x t^2\cos(t^2)\dd t$, il rapporto $H(x)/x^2$ è $0/0$ in zero e de l'Hôpital lo riduce a $x\cos(x^2)/2\to0$.
+\chapter{Serie numeriche A}
+\textit{Lezione 38}
+La serie $\sum_{k=m}^\infty a_k$ è il limite delle somme parziali $S_n=\sum_{k=m}^n a_k$. Può convergere, divergere a un infinito oppure non avere limite. Un numero finito di modifiche cambia eventualmente la somma, ma non il carattere. Per serie convergenti valgono le proprietà di linearità.
+\[
+\sum_{k=0}^n q^k=\frac{1-q^{n+1}}{1-q}\quad(q\ne1),\qquad
+\sum_{k=m}^\infty q^k=\frac{q^m}{1-q}\quad(|q|<1).
+\]
+Per $q\ge1$ le somme da $0$ divergono a $+\infty$; per $q\le-1$ non hanno limite. Per $q=1/5$ e $m=2$, la somma è $1/20$. Inoltre $0,\overline9=\sum_{k=1}^\infty9/10^k=1$.
+Per una telescopica $\sum_{k=m}^n(b_k-b_{k+1})=b_m-b_{n+1}$. Quindi $\sum_{k\ge1}1/[k(k+1)]=1$, mentre $\sum_{k=1}^n\ln(1+1/k)=\ln(n+1)\to+\infty$. Nelle somme di Riemann di $e^x$ su $[1,4]$, la ragione geometrica è $e^{3/n}$ e il limite delle somme è $e^4-e$.
+\chapter{Serie numeriche B}
+\textit{Lezione 39}
+\section{Termine generale e confronti}
+Se $S_n\to S$ allora $a_n=S_n-S_{n-1}\to0$. La serie armonica mostra che la condizione non è sufficiente. Per termini non negativi, le somme parziali crescono e convergono esattamente quando sono limitate. Il confronto diretto usa $0\le a_n\le b_n$ definitivamente, quello asintotico usa $a_n/b_n\to c\in(0,\infty)$. Per esempio $\ln(1+1/n)\sim1/n$ e la serie diverge.
+\section{Radice, rapporto e integrale}
+Per termini non negativi usa $L=\lim\sqrt[n]{a_n}$, oppure per termini positivi $L=\lim a_{n+1}/a_n$. Se $L<1$ c'è convergenza, se $L>1$ divergenza, se $L=1$ il criterio non decide. Per $2^n/n!$ il rapporto è $2/(n+1)\to0$.
+Se $f$ è continua, non negativa e decrescente definitivamente, $f(k+1)\le\int_k^{k+1} f\le f(k)$. Sommando si ottiene lo stesso carattere per $\sum f(k)$ e per l'integrale improprio. In particolare $\sum n^{-p}$ converge esattamente per $p>1$.
+\chapter{Serie numeriche C}
+\textit{Lezione 40}
+\section{Serie logaritmiche, assoluta e Leibniz}
+Per $\sum_{n\ge2}1/[n^\alpha(\ln n)^\beta]$ c'è convergenza se $\alpha>1$ o se $\alpha=1,\ \beta>1$. Il caso $\alpha=1$ si riduce con $u=\ln x$ al criterio integrale per le potenze.
+Se $\sum|a_n|$ converge, $\sum a_n$ converge: ogni somma di coda in modulo è al più la somma di coda dei moduli. Per esempio $|\sin(n!)/(3n^2+5)|\le1/(3n^2)$. Una serie alternata $\sum(-1)^n b_n$ converge se $b_n\ge0$, è decrescente definitivamente e tende a zero. Le somme parziali pari e dispari si avvicinano allo stesso valore. $\sum(-1)^n/\sqrt n$ converge secondo Leibniz e la serie dei moduli diverge.
+\section{Maclaurin ed Eulero}
+\[
+e^x=\sum_{n=0}^\infty\frac{x^n}{n!},\qquad
+\cos x=\sum_{n=0}^\infty\frac{(-1)^nx^{2n}}{(2n)!},\qquad
+\sin x=\sum_{n=0}^\infty\frac{(-1)^nx^{2n+1}}{(2n+1)!}.
+\]
+Da $e^{ix}$, separando potenze pari e dispari di $i$, segue $e^{ix}=\cos x+i\sin x$. Per riconoscere una somma, verifica segno, potenze, fattoriale e indice iniziale: $\sum_{n=1}^\infty2^n/n!=e^2-1$.
+\section{Ripasso degli esercizi finali}
+Per un parametro separa i punti problematici di un integrale e interseca le condizioni ottenute. Per una funzione a tratti controlla continuità al raccordo e confronta i due rapporti incrementali. Nei limiti dalla definizione risolvi la disuguaglianza in $\varepsilon$ per trovare una soglia o un intorno. Per integrali con valore assoluto dividi nei cambi di segno prima di sostituire la variabile.
 \end{document}
-
 
