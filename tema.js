@@ -29,7 +29,7 @@
 })();
 
 document.addEventListener('DOMContentLoaded', () => {
-  const nav = document.querySelector('header nav');
+    const nav = document.querySelector('header nav, header .top-actions');
   if (!nav) return;
 
   const style = document.createElement('style');
