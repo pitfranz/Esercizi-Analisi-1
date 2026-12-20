@@ -142,3 +142,29 @@ body:not(.catalog) main > details[open] > summary { border-bottom: 1px solid var
   .catalog .result { background: #fff; color: #000 }
   .catalog :is(.pdf-page, .list-category h4) { color: #333 }
 }
+
+/* La navigazione resta su una riga. */
+@media screen {
+  .catalog .topbar, body:not(.catalog) header > nav {
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    overflow-x: auto;
+    scrollbar-width: thin;
+  }
+  .catalog .topbar { justify-content: flex-start; gap: .75rem; padding-inline-end: 0; }
+  body:not(.catalog) header > nav { padding: .8rem clamp(1rem, 3vw, 2rem); }
+  .catalog .topbar .brand { flex: 0 0 auto; max-width: none; white-space: nowrap; }
+  .catalog .topbar .top-actions {
+    display: flex;
+    flex: 1 0 auto;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: .55rem;
+  }
+  .catalog .top-actions > *, header > nav > * { flex-shrink: 0; white-space: nowrap; }
+  .catalog .top-actions > .source-note { margin-inline-end: auto; }
+  header .theme-toggle { position: static; z-index: auto; }
+  .catalog .top-actions > .theme-toggle { order: 1; margin-inline-start: auto; }
+  .catalog .topbar :focus-visible, header > nav :focus-visible { outline-offset: -3px; }
+}
