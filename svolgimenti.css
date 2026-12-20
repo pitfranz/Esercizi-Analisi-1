@@ -168,3 +168,13 @@ body:not(.catalog) main > details[open] > summary { border-bottom: 1px solid var
   .catalog .top-actions > .theme-toggle { order: 1; margin-inline-start: auto; }
   .catalog .topbar :focus-visible, header > nav :focus-visible { outline-offset: -3px; }
 }
+
+@media screen {
+  .catalog .topbar .top-actions { flex: 1 1 auto; min-width: 0; }
+  .catalog .top-actions > .source-note {
+    flex: 0 1 auto;
+    min-width: 0;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+}
